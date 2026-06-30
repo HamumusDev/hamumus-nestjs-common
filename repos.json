@@ -1,0 +1,13 @@
+{
+  "repos": [
+    {
+      "name": "HamumusDev/testing",
+      "packages": [
+        "@hamumusdev/nestjs-core",
+        "@hamumusdev/nestjs-testing",
+        "@hamumusdev/nestjs-typescript",
+        "@hamumusdev/nestjs-eslint"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "@hamumusdev/platform",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=24",
+    "npm": ">=10"
+  },
+  "scripts": {
+    "publish:all": "npm publish --workspaces --access public"
+  }
+}

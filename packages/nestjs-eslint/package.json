@@ -1,0 +1,20 @@
+{
+  "name": "@hamumusdev/nestjs-eslint",
+  "version": "1.0.0",
+  "description": "Shared ESLint config and pinned dependencies for NestJS",
+  "license": "MIT",
+  "main": "eslint.config.mjs",
+  "exports": {
+    ".": "./eslint.config.mjs"
+  },
+  "peerDependencies": {
+    "@eslint/eslintrc": "3.3.5",
+    "@eslint/js": "10.0.1",
+    "eslint": "10.6.0",
+    "eslint-config-prettier": "10.1.8",
+    "eslint-plugin-prettier": "5.5.6",
+    "eslint-plugin-simple-import-sort": "13.0.0",
+    "globals": "17.7.0",
+    "typescript-eslint": "8.62.1"
+  }
+}
