@@ -24,9 +24,6 @@ jobs:
           registry-url: 'https://npm.pkg.github.com'
           scope: '@hamumusdev'
 
-      - name: Install dependencies
-        run: npm ci
-
       - name: Publish all packages
         run: npm run publish:all
         env:
