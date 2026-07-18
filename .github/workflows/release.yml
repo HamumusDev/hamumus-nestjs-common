@@ -26,6 +26,13 @@ jobs:
           registry-url: 'https://npm.pkg.github.com'
           scope: '@hamumusdev'
 
+      - name: Configure npm registry
+        run: |
+          echo "@hamumusdev:registry=https://npm.pkg.github.com" >> .npmrc
+          echo "//npm.pkg.github.com/:_authToken=${NODE_AUTH_TOKEN}" >> .npmrc
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
       - name: Publish all packages
         run: npm run publish:all
         env:

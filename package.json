@@ -10,6 +10,6 @@
     "npm": ">=10"
   },
   "scripts": {
-    "publish:all": "npm publish --workspaces --access public"
+    "publish:all": "node scripts/publish.mjs"
   }
 }
