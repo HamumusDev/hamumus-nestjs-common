@@ -1,11 +1,13 @@
 name: Release & Propagate
 
 on:
+  workflow_dispatch:            # allows manual trigger from GitHub Actions UI
   push:
     branches: [main]
     paths:
-      - 'catalog.json'          # only runs when versions actually change
+      - 'catalog.json'
       - 'packages/**/package.json'
+      - '.github/workflows/release.yml'
 
 jobs:
   release:
